@@ -5,6 +5,13 @@ permissions:
 on:
   schedule:
   - cron:  '0 0 */1 * *'
+  workflow_call:
+    inputs:
+      top_list_size:
+        description: "Maximum number of top issues/PRs to list"
+        required: false
+        type: string
+        default: "20"
 #on:
 #  issues:
 #    types: [opened, transferred]
@@ -30,4 +37,4 @@ jobs:
         top_bugs: true
         top_features: true
         top_pull_requests: true
-        top_list_size: 20
+        top_list_size: ${{ inputs.top_list_size || 20 }}

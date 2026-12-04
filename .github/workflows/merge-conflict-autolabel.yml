@@ -3,6 +3,13 @@ on:
   push:
     branches:
       - main
+  workflow_call:
+    inputs:
+      conflict_label_name:
+        description: "Label name to apply when a PR has merge conflicts"
+        required: false
+        type: string
+        default: "💥 Merge Conflicts"
 
 permissions:
   contents: read
@@ -18,7 +25,7 @@ jobs:
     steps:
       - uses: mschilde/auto-label-merge-conflicts@master
         with:
-          CONFLICT_LABEL_NAME: "💥 Merge Conflicts"
+          CONFLICT_LABEL_NAME: ${{ inputs.conflict_label_name || '💥 Merge Conflicts' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MAX_RETRIES: 5
           WAIT_MS: 5000
