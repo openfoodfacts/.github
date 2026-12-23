@@ -4,9 +4,10 @@ name: '👩‍💻 Auto-assign Pull Request Author'
 on:
   pull_request_target:
     types: [opened, reopened]
+  workflow_call:
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 permissions:
