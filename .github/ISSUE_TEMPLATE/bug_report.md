@@ -7,8 +7,13 @@ assignees: ''
 
 ---
 
+
+
 ### What
 <!-- A clear and concise description of what the bug is.-->
+
+### Why
+<!-- Insert what this task will be useful for, and who/which persona/which use-case it will serve -->
 
 ### Steps to reproduce the behavior:
 1. <!-- Go to '...' -->
@@ -19,7 +24,7 @@ assignees: ''
 <!-- A clear and concise description of what you expected to happen. -->
 
 ### Screenshots
-<!-- (Optional, delete if not needed) -->
+<!-- (Mandatory for all UI impacting issues, delete if not needed) -->
 
 ### Platform (Desktop, Mobile, Hunger Games)
  - OS: <!-- [e.g. iOS, Android, Desktop] -->
