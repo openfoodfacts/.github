@@ -8,7 +8,8 @@ assignees: ''
 
 ---
 
-Epic: #
+### Why
+<!-- Insert what this task will be useful for, and who/which persona/which use-case it will serve -->
 
 ### Description
 <!-- e.g. When tapping on the search box, Carla sees suggestions based on her search history to speed up the search process -->
